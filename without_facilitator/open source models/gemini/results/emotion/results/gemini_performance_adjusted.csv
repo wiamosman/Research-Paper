@@ -1,0 +1,7 @@
+Metric,Overall (Gemini-Adj),Detection (Gemini-Adj)
+ACC,0.8251,0.8251
+P,0.6541,0.6541
+R,0.6066,0.6066
+F1,0.6089,0.6089
+WP,0.8429,0.8429
+WF1,0.8239,0.8239

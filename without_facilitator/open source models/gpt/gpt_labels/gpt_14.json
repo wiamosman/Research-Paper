@@ -1,0 +1,357 @@
+{
+    "video_id": "audio14",
+    "duration": "0:02:50.383",
+    "title": "Making Potato Salad",
+    "utterances": [
+        {
+            "speaker": "grandmother",
+            "text": " You don't need the phone because you're going to need your hands here, Cora. ",
+            "intent": "advise",
+            "dialogue_act": "statement-non-opinion",
+            "emotion": "neutral",
+            "generation_gap_indicator": "digital disparity",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": " All right.",
+            "intent": "acknowledge",
+            "dialogue_act": "acknowledge",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": " What do I do?.",
+            "intent": "ask for help",
+            "dialogue_act": "question",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": " I'm going to tell you in a minute. You're going to squeeze out the salt from the potatoes when I'm ready.",
+            "intent": "inform",
+            "dialogue_act": "statement-non-opinion",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": "Any particular technique with what you're doing here?",
+            "intent": "ask for help",
+            "dialogue_act": "question",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": "No. Just fast.",
+            "intent": "advise",
+            "dialogue_act": "statement-non-opinion",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": " Fast.",
+            "intent": "acknowledge",
+            "dialogue_act": "acknowledge",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": "Your grandmother's very fast. And I don't use a big knife.  because I'm afraid of them. I had one like that, I cut my finger, I gave it to your father. With each batch of potato, you put up a cut up onion, because the onion, the onion stops the potato from turning black, and you're cooking with it anyway. You're gonna take the potato and cut them in little chunkies. ",
+            "intent": "explain",
+            "dialogue_act": "statement-non-opinion",
+            "emotion": "happy",
+            "generation_gap_indicator": "digital disparity",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": "Little chunkies , is that an official chef de cuisine term?",
+            "intent": "joke",
+            "dialogue_act": "statement-opinion",
+            "emotion": "happy",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": " And only use peanut oil, because it tastes like crap otherwise.",
+            "intent": "advise",
+            "dialogue_act": "statement-non-opinion",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": "Hhhhhhhh",
+            "intent": "joke",
+            "dialogue_act": "backchannel",
+            "emotion": "joy",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": " The oil has to be hot or the potatoes will stick to the pan. All right, here.",
+            "intent": "advise",
+            "dialogue_act": "statement-non-opinion",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": " I can do that.",
+            "intent": "acknowledge",
+            "dialogue_act": "acknowledge",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": " All right, you can do this, look.",
+            "intent": "encourage",
+            "dialogue_act": "statement-non-opinion",
+            "emotion": "happy",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": "Okay, yeah. I can",
+            "intent": "acknowledge",
+            "dialogue_act": "acknowledge",
+            "emotion": "happy",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": "  Put in a couple of onion. Put the potatoes in.",
+            "intent": "command",
+            "dialogue_act": "command",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": "All right, here we go.",
+            "intent": "acknowledge",
+            "dialogue_act": "acknowledge",
+            "emotion": "excited",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": " No, no, not the onion. Peck it with your hand. I don't want it too mushy. and take out any big chunks that didn't grind. No, with the spoon!",
+            "intent": "warn",
+            "dialogue_act": "command",
+            "emotion": "frustrated",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": " I didn't hear that instruction.",
+            "intent": "complain",
+            "dialogue_act": "statement-non-opinion",
+            "emotion": "frustrated",
+            "generation_gap_indicator": "ignored input",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": " because you weren't listening. Do it over here so you don't have two seams dirty. ",
+            "intent": "criticize",
+            "dialogue_act": "statement-opinion",
+            "emotion": "angry",
+            "generation_gap_indicator": "ignored input",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": " A lot of rules in this kitchen.",
+            "intent": "complain",
+            "dialogue_act": "statement-opinion",
+            "emotion": "frustrated",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": " Yeah ! you dont have to do it here!Look!",
+            "intent": "emphasize",
+            "dialogue_act": "statement-opinion",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": " Now you have potato all over the kitchen and your plants.",
+            "intent": "complain",
+            "dialogue_act": "statement-opinion",
+            "emotion": "frustrated",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": "  I didn't normally. there is jewish expression called shugadine have you heard of this expression?",
+            "intent": "introduce",
+            "dialogue_act": "statement-non-opinion",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": "Suger dine?",
+            "intent": "ask for help",
+            "dialogue_act": "question",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": "shugadine I dont know how to spell just use your eyes and figure it out!",
+            "intent": "explain",
+            "dialogue_act": "statement-non-opinion",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": "Hhhhhha Are you gonna show us how to do this?",
+            "intent": "ask for help",
+            "dialogue_act": "question",
+            "emotion": "excited",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": " Yeah here you go! come in!",
+            "intent": "invite",
+            "dialogue_act": "statement-non-opinion",
+            "emotion": "happy",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": "Okay, yeah. I can",
+            "intent": "acknowledge",
+            "dialogue_act": "acknowledge",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": " No measuring.",
+            "intent": "command",
+            "dialogue_act": "command",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": " What's that?",
+            "intent": "ask for help",
+            "dialogue_act": "question",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": " White pepper.",
+            "intent": "inform",
+            "dialogue_act": "statement-non-opinion",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": " Not black pepper?",
+            "intent": "ask for help",
+            "dialogue_act": "question",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandmother",
+            "text": "  Never when you cook. Only when you cook gourmet food. Only white pepper. Chinese people don't use it.",
+            "intent": "explain",
+            "dialogue_act": "statement-non-opinion",
+            "emotion": "neutral",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        },
+        {
+            "speaker": "grandson",
+            "text": "Is that right ? This one handed technique!!",
+            "intent": "doubt",
+            "dialogue_act": "question",
+            "emotion": "surprise",
+            "generation_gap_indicator": "none",
+            "interruption_role": "none",
+            "interruption_type": "none"
+        }
+    ]
+}
