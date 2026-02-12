@@ -53,10 +53,7 @@ DEFINITIONS & EXAMPLES:
 - others: Filler or non-verbal sounds. (e.g., "[Laughs]", "Hmm...")
 
 RULES:
-1. Respond with ONLY the label name. No explanation.
-2. If the Target describes an action being taken (e.g., "I'm setting up the camera"), classify as 'statement-non-opinion'.
-3. A response to a question is 'answer'.
-"""
+Your final response must ONLY contain the predicted label name. Do not write any explanation or surrounding text, and do not use quotes around the label"""
 
 # ==========================================================
 ### 3. UTILITIES & DATA LOADING ###

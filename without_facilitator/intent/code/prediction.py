@@ -35,13 +35,6 @@ INTENT_LABELS_RAW = [
 INTENT_LABELS_LIST = [label.strip().lower() for label in INTENT_LABELS_RAW]
 INTENT_LABELS_CSV = ', '.join(INTENT_LABELS_LIST)
 
-# Map common model variations back to your strict list
-SYNONYM_MAP = {
-    "thanks": "thank", "apologize": "apologise", "apology": "apologise",
-    "great": "praise", "fantastic": "praise", "amazing": "praise",
-    "disagreeing": "oppose", "refuse": "refuse", "requesting help": "ask for help",
-    "asking for opinion": "asking for opinions", "acknowledgment": "acknowledge"
-}
 
 FEW_SHOT_SAMPLES = [
     {"text": "Hello, welcome back to the show.", "intent": "greet"},

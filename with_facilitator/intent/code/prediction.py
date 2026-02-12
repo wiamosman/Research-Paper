@@ -35,13 +35,6 @@ INTENT_LABELS_RAW = [
 INTENT_LABELS_LIST = [label.strip().lower() for label in INTENT_LABELS_RAW]
 INTENT_LABELS_CSV = ', '.join(INTENT_LABELS_LIST)
 
-SYNONYM_MAP = {
-    "thanks": "thank", "apologize": "apologise", "apology": "apologise",
-    "great": "praise", "fantastic": "praise", "amazing": "praise",
-    "disagreeing": "oppose", "refuse": "refuse", "requesting help": "ask for help",
-    "asking for opinion": "asking for opinions", "acknowledgment": "acknowledge"
-}
-
 FEW_SHOT_SAMPLES = [
     {"text": "Hello, welcome back to the show.", "intent": "greet"},
     {"text": "That's not right; the oven temperature is too low.", "intent": "criticize"},
@@ -64,10 +57,7 @@ Your task: Classify the utterance into EXACTLY ONE category from this list:
 [{INTENT_LABELS_CSV}]
 
 STRICT RULES:
-1. Output ONLY the label word. No sentences, no "The intent is:".
-2. If the utterance is short (e.g., "Aha", "Yeah", "Okay"), it is usually 'acknowledge' or 'confirm'.
-3. If multiple intents seem possible, choose the one that most specifically describes the speaker's goal.
-4. Do not use quotes.
+Your final response must ONLY contain the predicted label name. Do not write any explanation or surrounding text, and do not use quotes around the label"
 
 {FEW_SHOT_EXAMPLES_STRING}"""
 

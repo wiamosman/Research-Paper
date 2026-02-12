@@ -76,7 +76,6 @@ def get_file_pairs():
     return pairs
 
 def clean_label(label_str: str) -> str:
-    """Extracts the first valid emotion found in the output string."""
     words = re.sub(r'[^\w\s]', ' ', label_str.lower()).split()
     for word in words:
         if word in EMOTION_LABELS_LIST:

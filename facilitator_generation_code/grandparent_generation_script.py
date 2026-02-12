@@ -4,13 +4,9 @@ import time
 import requests
 import re
 
-# --- UNIVERSITY NETWORK SETUP ---
-os.environ['NO_PROXY'] = '*'
-os.environ['http_proxy'] = ''
-os.environ['https_proxy'] = ''
 
 API_KEY = "KEY"
-URL = "https://aigc-api.hkust-gz.edu.cn/v1/chat/completions"
+URL = "GPT_API"
 MODEL_ID = "gpt-4o-2024-08-06"
 
 DATASET_PATH = "/Users/apple/StudioProjects/Research Project/dataset/labeled_data"
