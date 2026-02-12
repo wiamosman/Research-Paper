@@ -16,6 +16,16 @@ The project evaluates the model's ability to predict **5 Social Cues**:
 
 ### Models Evaluated
 We benchmarked **6 Open-Source models** alongside  **Closed-Source models**:
+
+**Open-Source Models:**
+* Mistral-7B
+* InternLM-2.5-7B
+* Qwen2.5-7B
+* Qwen2.5-1.5B
+* Llama-3.1-8B
+* Llama-3.2-3B
+  
+**Closed-Source Models:**
 * GPT-4
 * Gemini 3 Flash
 
